@@ -1,13 +1,13 @@
-# Only the site goes to Vercel; the engine, caches and dependencies stay home.
-.venv
-.venv-tools
-out
-web/node_modules
-web/.next
-core
-roastmygithub
-api
-tests
-tools
-docs
-.claude
+# Only the site goes to Vercel. Leading slashes anchor each line to the repo root, so web/app/api is kept.
+/.venv
+/.venv-tools
+/out
+/core
+/roastmygithub
+/api
+/tests
+/tools
+/docs
+/.claude
+/web/node_modules
+/web/.next
